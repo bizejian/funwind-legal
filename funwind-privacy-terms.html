@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funwind · 隐私政策与用户协议</title>
+<style>
+  :root{
+    --ink:#131a1f;
+    --ink-2:#3d4a55;
+    --ink-3:#6b7a87;
+    --line:#e3e8ec;
+    --bg:#f6f8f9;
+    --card:#ffffff;
+    --accent:#0f8f8f;
+    --accent-soft:#e6f5f4;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.9;
+  }
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{
+    max-width:900px;margin:0 auto;padding:10px 20px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  }
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;}
+  .logo{
+    width:28px;height:28px;border-radius:9px;background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;
+  }
+  .tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .tabs,.lang{display:flex;background:#eef2f4;border-radius:999px;padding:3px;}
+  .tabs button,.lang button{
+    border:0;background:transparent;cursor:pointer;
+    padding:6px 14px;border-radius:999px;font-size:14px;color:var(--ink-2);
+    font-family:inherit;transition:.18s;
+  }
+  .tabs button.on,.lang button.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(15,30,40,.12);}
+  main{max-width:900px;margin:0 auto;padding:28px 20px 60px;}
+  .hero{
+    background:linear-gradient(160deg,#0f8f8f,#0b6f75);
+    color:#fff;border-radius:20px;padding:26px 26px 22px;margin-bottom:22px;
+  }
+  .hero h1{margin:0 0 6px;font-size:24px;line-height:1.4;font-weight:800;}
+  .hero .sub{margin:0;opacity:.9;font-size:14px;}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px;}
+  .card{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 14px;}
+  .card b{display:block;font-size:15px;margin-bottom:2px;}
+  .card span{font-size:13px;opacity:.86;line-height:1.6;}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--ink-3);
+    margin:0 0 18px;padding:0 4px;
+  }
+  .meta span{display:inline-flex;align-items:center;gap:6px;}
+  article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 28px 26px;}
+  .clause{padding:18px 0;border-bottom:1px solid var(--line);}
+  .clause:last-child{border-bottom:0;}
+  .clause h2{
+    font-size:16.5px;margin:0 0 8px;font-weight:700;line-height:1.6;
+    display:flex;gap:8px;align-items:baseline;
+  }
+  .clause h2 .num{
+    flex:0 0 auto;color:var(--accent);font-weight:800;font-size:14px;
+    background:var(--accent-soft);border-radius:6px;padding:1px 7px;line-height:1.7;
+  }
+  .clause p{margin:0 0 8px;color:var(--ink-2);font-size:15.5px;}
+  .clause p:last-child{margin-bottom:0;}
+  ul{margin:6px 0 8px;padding-left:20px;color:var(--ink-2);font-size:15.5px;}
+  li{margin:3px 0;}
+  .note{background:#f7fafb;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14.5px;color:var(--ink-2);}
+  .contact{display:grid;gap:6px;font-size:15px;color:var(--ink-2);}
+  footer{max-width:900px;margin:0 auto;padding:0 20px 50px;font-size:13px;color:var(--ink-3);line-height:1.8;}
+  body.lang-zh .en{display:none;}
+  body.lang-en .zh{display:none;}
+  @media (max-width:640px){
+    main{padding:18px 14px 40px;}
+    article{padding:6px 18px 20px;border-radius:14px;}
+    .hero{padding:20px 18px;border-radius:16px;}
+    .hero h1{font-size:20px;}
+    .cards{grid-template-columns:1fr;gap:8px;}
+    .bar{padding:8px 14px;}
+  }
+</style>
+</head>
+<body class="lang-zh">
+
+<header>
+  <div class="bar">
+    <div class="brand"><span class="logo">F</span><span>Funwind</span></div>
+    <div class="tools">
+      <div class="tabs">
+        <button id="tabPrivacy" class="on" data-doc="privacy"><span class="zh">隐私政策</span><span class="en">Privacy</span></button>
+        <button id="tabTerms" data-doc="terms"><span class="zh">用户协议</span><span class="en">Terms</span></button>
+      </div>
+      <div class="lang">
+        <button id="langZh" class="on">中文</button>
+        <button id="langEn">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1><span class="zh">你的画面，只留在你的手机上</span><span class="en">Your footage never leaves your phone</span></h1>
+    <p class="sub"><span class="zh">Funwind 隐私政策与用户协议</span><span class="en">Funwind — Privacy Policy &amp; Terms of Service</span></p>
+    <div class="cards">
+      <div class="card">
+        <b><span class="zh">不联网</span><span class="en">No network</span></b>
+        <span><span class="zh">未申请网络访问权限，技术上无法向外发送数据</span><span class="en">No network permission is requested; the app cannot transmit data</span></span>
+      </div>
+      <div class="card">
+        <b><span class="zh">不建账号</span><span class="en">No account</span></b>
+        <span><span class="zh">无注册、无登录、无会员与内购</span><span class="en">No sign-up, no login, no membership, no purchases</span></span>
+      </div>
+      <div class="card">
+        <b><span class="zh">不上传</span><span class="en">No upload</span></b>
+        <span><span class="zh">视频、录音、词包、战绩全部留在本机</span><span class="en">Videos, audio, word packs and scores stay on device</span></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="meta">
+    <span><span class="zh">版本 1.0.0</span><span class="en">Version 1.0.0</span></span>
+    <span><span class="zh">更新日期：2026 年 12 月 11 日</span><span class="en">Updated: December 11, 2026</span></span>
+    <span><span class="zh">生效日期：2026 年 12 月 11 日</span><span class="en">Effective: December 11, 2026</span></span>
+  </div>
+
+  <!-- ===== 视图：隐私政策 ===== -->
+  <article id="docPrivacy">
+
+    <div class="clause">
+      <h2><span class="num">01</span><span class="zh">我们如何处理你的信息</span><span class="en">How we handle your information</span></h2>
+      <p class="zh">本应用是一款完全离线的本地应用，不设服务器，不对接任何云端接口。我们不收集、不存储、不上传你的任何个人信息，不读取通讯录、短信、通话记录、位置、剪贴板、相册与文件列表，不采集设备标识符（如 IMEI、OAID、Android ID 类标识），不采集应用安装列表。</p>
+      <p class="zh">由于本应用未申请网络访问权限，它在技术上不具备向外发送数据的能力。</p>
+      <p class="en">Funwind is a fully offline, on-device app. It has no server and connects to no cloud service. We do not collect, store or upload any personal information. We do not access your contacts, SMS, call logs, location, clipboard, photo library or file list, and we do not collect device identifiers (such as IMEI, OAID or Android ID) or your list of installed apps.</p>
+      <p class="en">Because the app does not request network access permission, it is technically incapable of sending data off your device.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">02</span><span class="zh">相机权限与影像数据</span><span class="en">Camera permission and image data</span></h2>
+      <p class="zh">相机权限仅在你进入比划对局、开启画面预览或开始录制视频时申请与使用。相机采集的画面在你的设备内存中实时渲染为预览画面，并在你开启录制时由系统录屏能力写入本地视频文件。影像数据不会离开你的设备，我们无法查看、获取或备份你录制的任何画面。</p>
+      <p class="zh">若你拒绝相机权限，对局仍可正常进行，画面区域将显示占位背景，但无法录制视频。</p>
+      <p class="en">Camera permission is requested and used only when you start a round, turn on the preview, or begin recording. The camera feed is rendered in device memory as a live preview, and when you start recording it is written to a local video file by the system screen-recording capability. Image data never leaves your device; we cannot view, obtain or back up any footage you record.</p>
+      <p class="en">If you deny camera permission, you can still play — the camera area shows a placeholder background, but video recording is unavailable.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">03</span><span class="zh">麦克风权限与音频数据</span><span class="en">Microphone permission and audio data</span></h2>
+      <p class="zh">麦克风权限仅用于在你开启视频录制时同步采集环境声音，并与画面一起写入同一个本地视频文件。音频不会被单独保存，不会被传输，也不会用于语音识别或任何形式的分析。</p>
+      <p class="zh">若你拒绝麦克风权限，视频将不含声音，其余功能不受影响。</p>
+      <p class="en">Microphone permission is used only to capture ambient sound while you are recording video, and the audio is written into the same local video file as the picture. Audio is not stored separately, not transmitted, and not used for speech recognition or any form of analysis.</p>
+      <p class="en">If you deny microphone permission, the recorded video will have no sound; all other features keep working.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">04</span><span class="zh">震动能力</span><span class="en">Vibration capability</span></h2>
+      <p class="zh">震动属于安装即授予的系统级权限，仅用于对局过程中的轻触反馈，不涉及任何数据的采集与处理。你可以在应用内的设置中关闭震动反馈，关闭后对局功能完全不受影响。</p>
+      <p class="en">Vibration is a system-level permission granted at install time. It is used only for light haptic feedback during a round and involves no collection or processing of data. You can turn haptics off in the app settings; gameplay is unaffected.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">05</span><span class="zh">本地存储的信息清单</span><span class="en">What is stored on your device</span></h2>
+      <p class="zh">本应用仅在设备本地保存以下数据：</p>
+      <ul class="zh">
+        <li>你录制的视频文件与其首帧缩略图；</li>
+        <li>对局历史记录（题数、答对与跳过结果、用时等统计信息）；</li>
+        <li>你通过 TXT 文件导入的自定义词包；</li>
+        <li>应用设置项（界面语言、音效开关、震动开关、题目卡缩放与位置、赛制配置）；</li>
+        <li>你已同意的协议版本号。</li>
+      </ul>
+      <p class="zh">视频删除后进入回收站，回收站内超过 7 天的视频会在应用下次启动时自动清理。上述数据均不设云端副本，卸载本应用即全部删除。</p>
+      <p class="zh note">例外情形：当你主动点击「保存到相册」或「分享」时，视频会由系统能力写入相册，或经系统分享面板发送给你自行选定的应用。这一动作完全由你发起，数据离开本应用后的处理由你和对应应用决定，本应用不再参与。</p>
+      <p class="en">The app stores the following data locally, on your device only:</p>
+      <ul class="en">
+        <li>Video files you record, and their first-frame thumbnails;</li>
+        <li>Game history (word count, correct and skipped results, duration and similar statistics);</li>
+        <li>Custom word packs you import from a TXT file;</li>
+        <li>App settings (interface language, sound, vibration, card zoom and position, game mode configuration);</li>
+        <li>The version number of the agreement you accepted.</li>
+      </ul>
+      <p class="en">Deleted videos go to a recycle bin, and videos kept there for more than 7 days are cleaned up automatically the next time the app starts. None of this data has a cloud copy; uninstalling the app deletes all of it.</p>
+      <p class="en note">One exception: when you tap “Save to album” or “Share”, the video is written to your photo library or handed to a third-party app you choose through the system share sheet. That action is initiated entirely by you; once the data leaves this app, how it is handled is decided by you and that app.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">06</span><span class="zh">信息的共享、转让与公开披露</span><span class="en">Sharing, transfer and disclosure</span></h2>
+      <p class="zh">我们不共享、不转让、不公开披露你的任何信息，因为我们本身不持有你的信息。本应用未集成任何广告、统计、推送、地图、支付、社交或崩溃上报类的第三方 SDK，不存在向第三方提供数据的链路。</p>
+      <p class="en">We do not share, transfer or disclose your information, because we do not hold it in the first place. The app integrates no third-party SDK for advertising, analytics, push notifications, maps, payments, social features or crash reporting, so there is no channel through which data could reach a third party.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">07</span><span class="zh">你的权利与操作路径</span><span class="en">Your rights and how to exercise them</span></h2>
+      <p class="zh">由于数据全部保存在本地，你可以直接在应用内行使以下权利：在历史记录页查看全部对局记录；在视频列表页播放、分享、保存到相册或删除视频；在回收站页彻底删除或还原视频；在对局页的设置面板中关闭音效与震动；在系统设置中关闭相机与麦克风权限以撤回授权；卸载应用以一次性清除全部本地数据。我们无法远程访问或代你删除数据，也不会保留任何删除痕迹。</p>
+      <p class="en">Because all data lives on your device, you can exercise these rights inside the app: view every round in the history page; play, share, save to album or delete videos in the video list; permanently delete or restore videos from the recycle bin; turn sound and vibration off in the in-game settings panel; revoke camera and microphone permissions in system settings; or uninstall the app to erase all local data at once. We cannot access your data remotely or delete it on your behalf, and we keep no record of what you delete.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">08</span><span class="zh">未成年人信息保护</span><span class="en">Protection of minors</span></h2>
+      <p class="zh">本应用不会主动收集未成年人的任何个人信息。由于所有数据均保存在本地且不出设备，未成年人的使用记录不会被开发者获取。监护人应当指导未成年人正确使用相机与录制功能，避免拍摄到不愿被记录的第三方画面。</p>
+      <p class="en">The app does not knowingly collect any personal information from minors. Because all data stays on the device, a minor’s activity is never visible to the developer. Guardians should guide minors in using the camera and recording features responsibly, and avoid recording bystanders who do not wish to be filmed.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">09</span><span class="zh">政策的更新与联系我们</span><span class="en">Updates and contact</span></h2>
+      <p class="zh">当本应用功能调整导致数据处理方式变化时，我们会同步更新本政策并提升协议版本号，你下次启动时将重新阅读并确认。由于本应用不收集你的联系方式，若你对本政策有疑问、意见或投诉，可通过你获取本应用的应用市场（分发平台）的反馈渠道联系开发者，我们将在收到反馈后尽快回应。</p>
+      <p class="en">If a change to the app alters how data is handled, we will update this policy and raise the agreement version number, and you will be asked to read and accept it again the next time you launch the app. Because the app does not collect your contact details, any question, comment or complaint can be sent to the developer through the feedback channel of the app market you downloaded the app from, and we will respond as soon as possible.</p>
+      <div class="contact">
+        <span class="zh">开发者：Funwind 开发团队</span>
+        <span class="en">Developer: the Funwind team</span>
+        <span class="zh">联系方式：见应用市场应用详情页的开发者反馈入口</span>
+        <span class="en">Contact: the developer feedback entry on the app’s store listing page</span>
+      </div>
+    </div>
+
+  </article>
+
+  <!-- ===== 视图：用户协议 ===== -->
+  <article id="docTerms" hidden>
+
+    <div class="clause">
+      <h2><span class="num">01</span><span class="zh">协议的接受与生效</span><span class="en">Acceptance and effectiveness</span></h2>
+      <p class="zh">当你点击「同意并继续」后，本协议即在你与本应用之间成立并生效。你确认已年满 14 周岁；若你未满 14 周岁，应在监护人陪同下阅读本协议，并在取得监护人同意后使用本应用。若你不同意本协议全部或部分内容，请停止使用并退出本应用。</p>
+      <p class="en">By tapping “Agree and continue”, you enter into this agreement with the app, effective immediately. You confirm that you are at least 14 years old; if you are younger, you should read this agreement with a guardian and use the app only with their consent. If you do not agree with all or part of this agreement, please stop using the app and exit.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">02</span><span class="zh">服务内容</span><span class="en">What the app provides</span></h2>
+      <p class="zh">本应用提供以下本地功能：多语种内置词库出题（19 种语言、14 类主题）、比划与猜词对局、题目提示、相机画面实时预览、对局过程录制为本地视频、对局结果统计与回放、历史记录管理、回收站清理、TXT 词包本地导入，以及界面语言、音效与震动等个性化设置。</p>
+      <p class="zh">本应用不提供账号体系、云同步、在线对战、社交分享平台、内购与广告服务，也不向你收取任何费用。</p>
+      <p class="en">The app provides the following on-device features: built-in multilingual word decks (19 languages, 14 categories), word-guessing rounds, hints, live camera preview, recording of a round into a local video, result statistics and playback, history management, a recycle bin, local import of TXT word packs, and personal settings such as interface language, sound and vibration.</p>
+      <p class="en">The app provides no account system, cloud sync, online multiplayer, social platform, in-app purchases or advertising, and charges no fees.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">03</span><span class="zh">使用规则</span><span class="en">Rules of use</span></h2>
+      <p class="zh">你承诺仅将本应用用于合法、正当的娱乐用途，不得利用本应用制作、录制、传播含有违法违规、侵犯他人合法权益（包括但不限于肖像权、名誉权、隐私权）内容的视频；不得对本应用进行反向工程、反编译、破解、篡改或制作衍生作品；不得以任何形式干扰本应用的正常运行。因你违反上述约定产生的法律责任由你自行承担。</p>
+      <p class="en">You agree to use the app only for lawful entertainment. You must not use it to create, record or distribute videos that are unlawful or that infringe the rights of others (including but not limited to likeness, reputation and privacy); you must not reverse engineer, decompile, crack, modify or create derivative works from the app; and you must not interfere with its normal operation. You are solely responsible for any legal liability arising from a breach of these rules.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">04</span><span class="zh">设备权限与功能对应关系</span><span class="en">Permissions and the features they serve</span></h2>
+      <p class="zh">为实现核心功能，本应用需要调用以下系统能力：相机权限，用于比划过程的实时画面预览与视频录制；麦克风权限，用于为录制的视频同步采集声音；震动能力（安装即授予的系统级权限），用于对局中的轻微触感反馈。上述权限仅在你主动进入相应功能时调用，不会在后台静默启用。</p>
+      <p class="zh">你可以随时在系统「设置—应用—Funwind—权限」中关闭，关闭后对应的预览、录制或震动功能将不可用，其余功能不受影响。震动反馈也可以在应用的设置中一键关闭。本应用不申请网络访问权限，不具备上传能力。</p>
+      <p class="en">To deliver its core features the app uses the following system capabilities: camera, for live preview and video recording during a round; microphone, for capturing sound into the recorded video; and vibration (a system-level permission granted at install), for light haptic feedback. These capabilities are used only when you actively enter the relevant feature and are never enabled silently in the background.</p>
+      <p class="en">You can turn each one off at any time under Settings › Apps › Funwind › Permissions; the corresponding preview, recording or haptic feature then becomes unavailable while everything else keeps working. Haptics can also be switched off inside the app. The app does not request network access permission and is incapable of uploading.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">05</span><span class="zh">你录制的内容与本地数据</span><span class="en">Your recordings and local data</span></h2>
+      <p class="zh">你在本应用中录制的视频、生成的对局历史记录以及导入的词包，全部保存在本应用的沙箱目录内，仅你本人通过本应用可以访问。本应用不会扫描、不会分析、不会上传这些内容。你有责任自行保管设备与数据；删除应用或清除应用数据将导致上述内容不可恢复，请在卸载前自行备份需要保留的视频。</p>
+      <p class="en">Videos you record, the game history the app generates and the word packs you import are all stored in the app’s sandbox and accessible only to you through the app. The app does not scan, analyse or upload them. You are responsible for keeping your device and data safe; deleting the app or clearing its data permanently removes this content, so back up any videos you want to keep before uninstalling.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">06</span><span class="zh">知识产权</span><span class="en">Intellectual property</span></h2>
+      <p class="zh">本应用的界面设计、程序代码、内置词库的编排与分类结构等，其知识产权归开发者所有。你可以为个人娱乐目的免费使用本应用，但不得复制、修改、传播、出租、出售本应用或其任何部分，也不得将内置词库用于商业用途。</p>
+      <p class="en">The interface design, source code, and the arrangement and categorisation of the built-in word decks belong to the developer. You may use the app free of charge for personal entertainment, but you may not copy, modify, distribute, rent or sell the app or any part of it, nor use the built-in decks for commercial purposes.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">07</span><span class="zh">免责声明与风险提示</span><span class="en">Disclaimer and safety notice</span></h2>
+      <p class="zh">本应用按「现状」提供，受设备性能、系统版本、相机硬件与光线条件影响，可能出现预览卡顿、录制失败、画质降级、双摄不可用等情形，我们会尽力通过降级策略保障可用性，但不对录制结果的完整性、清晰度作出保证。</p>
+      <p class="zh">使用比划功能时，请务必注意人身与财产安全：不要在楼梯、水边、马路、厨房明火等危险环境中做大幅度动作，不要抛掷、摔打设备，不要遮挡视线。因你自身行为导致的设备损坏、人身伤害或第三方损害，由你自行承担。</p>
+      <p class="en">The app is provided “as is”. Depending on device performance, system version, camera hardware and lighting, you may encounter preview lag, failed recordings, reduced quality or unavailable dual-camera capture. We do our best to keep things working through graceful degradation, but we cannot guarantee that a recording will be complete or sharp.</p>
+      <p class="en">When playing, take care of your safety and your property: do not make large movements on stairs, near water, on roads or near open flames, do not throw or drop the device, and do not cover your eyes. You are responsible for any damage to the device, injury or harm to third parties caused by your own actions.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">08</span><span class="zh">未成年人保护</span><span class="en">Minors</span></h2>
+      <p class="zh">若你是未成年人，应在监护人指导下使用本应用，并合理安排使用时长，避免沉迷。监护人应当对被监护人的使用行为进行监督与指导，并对被监护人使用本应用产生的行为承担责任。本应用不含付费、充值、抽奖、广告推送与陌生人社交功能。</p>
+      <p class="en">If you are a minor, use the app under the guidance of a guardian, keep your play time reasonable and avoid excessive use. Guardians should supervise and guide the minor’s use and are responsible for that use. The app contains no payments, top-ups, lotteries, pushed advertising or stranger-social features.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">09</span><span class="zh">协议的变更与终止</span><span class="en">Changes and termination</span></h2>
+      <p class="zh">当本应用功能或法律要求发生变化时，我们可能更新本协议，并通过更新协议版本号的方式提示你：版本号提升后，你下次启动本应用时会重新看到协议页，需要阅读并再次确认后才能继续使用。若你不同意变更后的协议，请停止使用本应用。你可以随时通过卸载本应用终止本协议。</p>
+      <p class="en">If the app’s features or legal requirements change, we may update this agreement and signal it by raising the version number: after a version increase, you will see the agreement screen again on your next launch and must read and accept it before continuing. If you do not agree with the updated agreement, please stop using the app. You may terminate this agreement at any time by uninstalling the app.</p>
+    </div>
+
+    <div class="clause">
+      <h2><span class="num">10</span><span class="zh">法律适用与争议解决</span><span class="en">Governing law and disputes</span></h2>
+      <p class="zh">本协议的订立、生效、解释与争议解决适用中华人民共和国法律（不含冲突法）。因本协议产生的争议，双方应友好协商解决；协商不成的，任何一方可向开发者住所地有管辖权的人民法院提起诉讼。</p>
+      <p class="en">The formation, validity, interpretation and enforcement of this agreement are governed by the laws of the People’s Republic of China, excluding its conflict-of-law rules. Any dispute arising from this agreement should first be resolved through friendly negotiation; failing that, either party may bring the matter before the competent people’s court at the developer’s place of residence.</p>
+    </div>
+
+  </article>
+</main>
+
+<footer>
+  <span class="zh">本页内容与应用内《用户协议》与《隐私政策》（协议版本 1.0.0）一致。应用内协议更新时，本页同步更新并提升版本号。</span>
+  <span class="en">This page mirrors the Terms of Service and Privacy Policy shown inside the app (agreement version 1.0.0). When the in-app agreement changes, this page is updated and the version number is raised.</span>
+</footer>
+
+<script>
+  var docPrivacy = document.getElementById('docPrivacy');
+  var docTerms = document.getElementById('docTerms');
+  var tabPrivacy = document.getElementById('tabPrivacy');
+  var tabTerms = document.getElementById('tabTerms');
+  var langZh = document.getElementById('langZh');
+  var langEn = document.getElementById('langEn');
+
+  function showDoc(name) {
+    var isPrivacy = name !== 'terms';
+    docPrivacy.hidden = !isPrivacy;
+    docTerms.hidden = isPrivacy;
+    tabPrivacy.classList.toggle('on', isPrivacy);
+    tabTerms.classList.toggle('on', !isPrivacy);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    history.replaceState(null, '', isPrivacy ? '#privacy' : '#terms');
+  }
+
+  function setLang(lang) {
+    document.body.classList.toggle('lang-en', lang === 'en');
+    document.body.classList.toggle('lang-zh', lang !== 'en');
+    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    langZh.classList.toggle('on', lang !== 'en');
+    langEn.classList.toggle('on', lang === 'en');
+    try { localStorage.setItem('funwind-doc-lang', lang); } catch (e) {}
+  }
+
+  tabPrivacy.addEventListener('click', function () { showDoc('privacy'); });
+  tabTerms.addEventListener('click', function () { showDoc('terms'); });
+  langZh.addEventListener('click', function () { setLang('zh'); });
+  langEn.addEventListener('click', function () { setLang('en'); });
+
+  var savedLang = 'zh';
+  try { savedLang = localStorage.getItem('funwind-doc-lang') || 'zh'; } catch (e) {}
+  setLang(savedLang);
+  showDoc(location.hash === '#terms' ? 'terms' : 'privacy');
+</script>
+</body>
+</html>
